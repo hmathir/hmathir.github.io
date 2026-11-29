@@ -433,6 +433,19 @@ textarea{resize:vertical;min-height:90px}
 .road .ic{width:38px;height:38px;border-radius:11px;display:grid;place-items:center;background:var(--card2);border:1px solid var(--line2);font-size:18px}
 footer{margin-top:80px;padding:30px 0 40px;border-top:1px solid var(--line);color:var(--dim);font-size:13.5px}
 footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+.vc{display:none;margin:0 auto 26px;max-width:1180px;padding:0 20px}
+.vc.on{display:block}
+.vc-box{display:flex;align-items:center;gap:18px;flex-wrap:wrap;padding:16px 20px;border:1px solid var(--line2);border-radius:var(--r);background:linear-gradient(135deg,rgba(198,255,77,.06),rgba(77,225,255,.05))}
+.vc-dot{width:10px;height:10px;border-radius:50%;background:var(--green);box-shadow:0 0 0 0 rgba(62,230,160,.6);animation:vcp 2s infinite;flex:none}
+@keyframes vcp{70%{box-shadow:0 0 0 10px rgba(62,230,160,0)}100%{box-shadow:0 0 0 0 rgba(62,230,160,0)}}
+.vc-main{color:var(--tx);font-size:15px}
+.vc-main b{color:var(--lime);font-size:20px;font-weight:700}
+.vc-sub{color:var(--mut);font-size:13.5px}
+.vc-sub b{color:var(--tx)}
+.vc-cc{display:flex;gap:6px;flex-wrap:wrap;margin-left:auto}
+.vc-cc span{white-space:nowrap;padding:4px 10px;border-radius:99px;background:var(--card2);border:1px solid var(--line);font-size:12.5px;color:var(--mut)}
+.vc-cc span b{color:var(--tx);font-weight:600}
+@media(max-width:640px){.vc-cc{margin-left:0}}
 .skel{height:76px;border-radius:14px;background:linear-gradient(90deg,var(--card) 0,var(--card2) 50%,var(--card) 100%);background-size:200% 100%;animation:sk 1.3s infinite}
 @keyframes sk{to{background-position:-200% 0}}
 .reveal{opacity:0;transform:translateY(18px);transition:opacity .7s ease,transform .7s ease}
@@ -790,6 +803,13 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
     </div>
   </section>
 </div>
+
+<div class="vc" id="vc"><div class="vc-box">
+  <span class="vc-dot"></span>
+  <div><div class="vc-main">এ পর্যন্ত <b id="vcTotal">০</b> জন ঘুরে গেছেন</div>
+  <div class="vc-sub">আজ <b id="vcToday">০</b> জন · <b id="vcCountries">০</b>টি দেশ থেকে</div></div>
+  <div class="vc-cc" id="vcTop"></div>
+</div></div>
 
 <footer><div class="wrap">
   <span class="credit">Made with AI · Made by <a href="https://facebook.com/athirofficial" target="_blank" rel="noopener">HM Athir</a></span>
@@ -1601,6 +1621,20 @@ function boot(){
   fetch("https://open.er-api.com/v6/latest/USD").then(r=>r.json()).then(j=>{
     if(j&&j.result==="success"&&j.rates&&j.rates.BDT){ $("#cRate").value=j.rates.BDT.toFixed(2); $("#rateSrc").innerHTML='· লাইভ মিড-মার্কেট রেট (<a href="https://www.exchangerate-api.com" target="_blank" rel="noopener">ExchangeRate-API</a>)'; calc(); }
   }).catch(()=>{});
+  // ভিজিটর কাউন্টার (Cloudflare Worker + D1) — কোনো ব্যক্তিগত তথ্য রাখা হয় না
+  (function(){
+    const nf=new Intl.NumberFormat("bn-BD");
+    let dn=null; try{dn=new Intl.DisplayNames(["bn"],{type:"region"});}catch(e){}
+    const flag=cc=>/^[A-Z]{2}$/.test(cc)?String.fromCodePoint(...[...cc].map(c=>127397+c.charCodeAt(0))):"🌐";
+    fetch("https://freelanceradar-counter.hmathir.workers.dev/hit",{method:"POST"}).then(r=>r.ok?r.json():null).then(d=>{
+      if(!d||typeof d.total!=="number"||d.total<1) return;
+      $("#vcTotal").textContent=nf.format(d.total);
+      $("#vcToday").textContent=nf.format(d.today||0);
+      $("#vcCountries").textContent=nf.format(Math.max(d.countries||0,1));
+      $("#vcTop").innerHTML=(d.top||[]).map(([cc,n])=>`<span>${flag(cc)} ${dn?(dn.of(cc)||cc):cc} <b>${nf.format(n)}</b></span>`).join("");
+      $("#vc").classList.add("on");
+    }).catch(()=>{});
+  })();
 }
 if(document.readyState==="loading") document.addEventListener("DOMContentLoaded",boot); else boot();
 })();
