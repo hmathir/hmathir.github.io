@@ -482,6 +482,100 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
   .stat .v.num{font-size:20px}
   .logo span.full{display:none}
 }
+/* ===== market / compare / fun / start ===== */
+.mk-tabs,.pc-tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px}
+.mk-tabs button,.pc-tabs button{font:inherit;font-size:14.5px;font-weight:600;padding:8px 16px;border-radius:99px;border:1px solid var(--line2);background:transparent;color:var(--mut);cursor:pointer;transition:.15s}
+.mk-tabs button.on,.pc-tabs button.on{color:#0a0f02;background:var(--c,var(--lime));border-color:var(--c,var(--lime))}
+.mk-wrap{grid-template-columns:1.65fr 1fr;gap:16px}
+.mk-top{display:flex;justify-content:space-between;align-items:flex-start;gap:10px;margin-bottom:14px}
+.mk-kpis{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.kpi{background:rgba(6,9,18,.55);border:1px solid var(--line);border-radius:14px;padding:11px 12px}
+.kpi span{display:block;font-size:12.5px;color:var(--mut)}
+.kpi b{display:block;font-size:19px;line-height:1.25;margin:2px 0}
+.kpi i{font-style:normal;font-size:12.5px}
+.up{color:var(--green)}.dn{color:var(--red)}.fl8{color:var(--amber)}
+.mk-charts{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:16px}
+.mk-ct{font-size:13.5px;color:var(--mut);margin-bottom:6px}
+.mk-charts svg{width:100%;height:auto;display:block}
+.mk-mean ul{margin:12px 0 0 0;padding:0;list-style:none;display:flex;flex-direction:column;gap:10px}
+.mk-mean li{position:relative;padding:10px 12px 10px 34px;border-radius:12px;background:rgba(6,9,18,.5);border:1px solid var(--line);font-size:14.5px;line-height:1.55}
+.mk-mean li::before{content:attr(data-i);position:absolute;left:10px;top:9px}
+.mk-big{margin-top:16px}
+.mk-rows{display:flex;flex-direction:column;gap:26px;margin:30px 0 18px}
+a.btn{text-decoration:none}
+.mk-row{display:grid;grid-template-columns:120px 1fr;gap:12px;align-items:center}
+.mk-row .nm{font-weight:600;font-size:14px}
+.mk-row .bars{display:flex;gap:3px;align-items:flex-end;height:64px}
+.mk-row .bars div{flex:1;position:relative;border-radius:5px 5px 2px 2px;min-height:3px}
+.mk-row .bars div.g{background-image:repeating-linear-gradient(45deg,rgba(255,255,255,.25) 0 4px,transparent 4px 8px)!important}
+.mk-row .bars div span{position:absolute;bottom:100%;left:50%;transform:translateX(-50%);font-size:10.5px;color:var(--mut);white-space:nowrap;margin-bottom:2px}
+.mk-yrs{display:grid;grid-template-columns:120px 1fr;gap:12px}
+.mk-yrs div:last-child{display:flex;gap:3px}.mk-yrs div:last-child span{flex:1;text-align:center;font-size:11px;color:var(--dim)}
+.mk-lessons{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+.mk-lessons>div{display:flex;gap:10px;padding:12px;border-radius:14px;background:rgba(6,9,18,.5);border:1px solid var(--line)}
+.mk-lessons span{font-size:22px;line-height:1}.mk-lessons p{font-size:13.5px;color:var(--mut);line-height:1.55}.mk-lessons p b{color:var(--tx)}
+.disc{margin-top:16px;padding:14px 18px;border-radius:14px;border:1px solid rgba(255,184,77,.35);background:rgba(255,184,77,.07);font-size:14.5px;line-height:1.65;color:#f3dcb6}
+.disc b{color:var(--amber)}
+.cmp-card{padding:0;overflow:hidden}
+.cmp-scroll{overflow-x:auto}
+table.cmp{width:100%;border-collapse:collapse;min-width:720px;font-size:14px}
+.cmp th,.cmp td{padding:12px 14px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top;line-height:1.5}
+.cmp th{font-size:15px;position:sticky;top:0;background:#0d1322}
+.cmp th:first-child,.cmp td:first-child{color:var(--mut);font-weight:600;width:150px;white-space:nowrap}
+.cmp tr:hover td{background:rgba(255,255,255,.02)}
+.finder{grid-template-columns:1fr 1fr;gap:16px;margin-top:16px}
+.fq{font-size:17px;font-weight:600;margin:10px 0 12px}
+.fopts{display:flex;flex-direction:column;gap:8px}
+.fopts button{text-align:left;font:inherit;font-size:14.5px;padding:11px 14px;border-radius:12px;border:1px solid var(--line2);background:rgba(6,9,18,.5);color:var(--tx);cursor:pointer;transition:.15s}
+.fopts button:hover{border-color:var(--cyan);background:rgba(77,225,255,.06)}
+.fprog{display:flex;gap:5px;margin-top:6px}.fprog i{flex:1;height:5px;border-radius:9px;background:var(--line2)}.fprog i.on{background:var(--cyan)}
+.fres h3{font-size:24px;margin:6px 0}
+.fbar{display:grid;grid-template-columns:110px 1fr 44px;gap:10px;align-items:center;margin:7px 0;font-size:14px}
+.fbar div{height:10px;border-radius:9px;background:var(--line)}.fbar div i{display:block;height:100%;border-radius:9px}
+.pc-cols{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.pc-cols ul{list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:7px}
+.pc-cols li{font-size:14px;padding:8px 10px;border-radius:10px;background:rgba(6,9,18,.5);border:1px solid var(--line);line-height:1.5}
+.pc-cols h5{font-size:14px;margin-bottom:8px}
+.fun{grid-template-columns:1.4fr 1fr;gap:16px}
+.qz-h{display:flex;justify-content:space-between;align-items:center;gap:10px;font-size:13.5px;color:var(--mut)}
+.qz-q{font-size:19px;font-weight:600;margin:12px 0 14px;line-height:1.45}
+.qz-o{display:grid;grid-template-columns:1fr 1fr;gap:9px}
+.qz-o button{text-align:left;font:inherit;font-size:15px;padding:12px 14px;border-radius:12px;border:1px solid var(--line2);background:rgba(6,9,18,.5);color:var(--tx);cursor:pointer;transition:.15s}
+.qz-o button:hover:not(:disabled){border-color:var(--lime)}
+.qz-o button.ok{border-color:var(--green);background:rgba(62,230,160,.12)}
+.qz-o button.no{border-color:var(--red);background:rgba(255,92,122,.1)}
+.qz-o button:disabled{cursor:default}
+.qz-ex{margin-top:12px;padding:12px 14px;border-radius:12px;background:rgba(77,225,255,.07);border:1px solid rgba(77,225,255,.25);font-size:14.5px;line-height:1.6}
+.qz-end{text-align:center;padding:10px 0}
+.qz-score{font-family:'Space Grotesk';font-size:64px;font-weight:700;line-height:1;background:linear-gradient(95deg,var(--lime),var(--cyan));-webkit-background-clip:text;background-clip:text;color:transparent}
+.qz-badge{font-size:22px;font-weight:700;margin:8px 0 4px}
+.qz-share{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin-top:14px}
+.facts{display:flex;flex-direction:column}
+.facts-h{display:flex;justify-content:space-between;align-items:center}
+.fact{flex:1;margin-top:14px;padding:18px;border-radius:16px;background:linear-gradient(135deg,rgba(139,123,255,.12),rgba(77,225,255,.06));border:1px solid rgba(139,123,255,.25);min-height:190px;display:flex;flex-direction:column;justify-content:center}
+.fact .em{font-size:38px;line-height:1}.fact p{font-size:16.5px;line-height:1.6;margin-top:10px}.fact small{color:var(--mut);font-size:12.5px;margin-top:8px;display:block}
+.fdots{display:flex;gap:6px;justify-content:center;margin-top:12px}.fdots i{width:7px;height:7px;border-radius:50%;background:var(--line2)}.fdots i.on{background:var(--vio)}
+.start{grid-template-columns:1fr 1fr;gap:16px}
+.rt-out{margin:6px 0 10px;padding:14px;border-radius:14px;background:rgba(198,255,77,.07);border:1px solid rgba(198,255,77,.28)}
+.rt-out b{font-family:'Space Grotesk';font-size:34px;color:var(--lime)}
+.rt-out div{font-size:14px;color:var(--mut);margin-top:4px}
+.ck-h{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.ck-bar{height:8px;border-radius:9px;background:var(--line);margin:12px 0;overflow:hidden}.ck-bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--lime),var(--cyan));transition:width .3s}
+.ck-item{display:flex;gap:11px;align-items:flex-start;padding:9px 4px;border-bottom:1px dashed var(--line);cursor:pointer;font-size:14.5px;line-height:1.5}
+.ck-item input{width:18px;height:18px;margin-top:3px;accent-color:var(--lime);flex:none}
+.ck-item small{display:block;color:var(--mut);font-size:12.5px}
+.ck-item.done span{color:var(--mut);text-decoration:line-through}
+.src{margin-top:16px;padding:12px 16px;border-radius:14px;border:1px solid var(--line);background:var(--card)}
+.src summary{cursor:pointer;font-weight:600}
+.src ul{margin:10px 0 6px 18px;font-size:13.5px;line-height:1.8}.src a{color:var(--cyan)}
+@media (max-width:960px){.mk-wrap,.finder,.fun,.start{grid-template-columns:1fr}.mk-lessons{grid-template-columns:1fr 1fr}}
+@media (max-width:560px){
+  .mk-kpis{grid-template-columns:1fr 1fr}.mk-charts{grid-template-columns:1fr}.mk-lessons{grid-template-columns:1fr}
+  .mk-row,.mk-yrs{grid-template-columns:78px 1fr}.mk-row .nm{font-size:12.5px}.mk-row .bars div span{font-size:9px}
+  .qz-o{grid-template-columns:1fr}.qz-q{font-size:17px}.pc-cols{grid-template-columns:1fr}.fbar{grid-template-columns:92px 1fr 40px}
+  .cmp th:first-child,.cmp td:first-child{position:sticky;left:0;background:#0b101d;z-index:1;width:104px;white-space:normal}
+}
+
 /* ===== mobile v2 ===== */
 .bnav{display:none}
 .clk-more{display:none}
@@ -552,6 +646,8 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
       <button data-go="know">জানা দরকার</button>
       <button data-go="kit">টুলকিট</button>
       <button data-go="calc">আয় হিসাব</button>
+      <button data-go="market">মার্কেট</button>
+      <button data-go="fun">কুইজ</button>
     </div>
     <div class="bdclock">ঢাকা <b class="num" id="bdNow">--:--</b></div>
   </div>
@@ -855,6 +951,105 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
     </div>
   </section>
 
+  <section id="market" class="reveal">
+    <div class="sec-h">
+      <div><div class="tag">Marketplace radar</div><h2>Fiverr, Upwork, Freelancer.com — কার কী অবস্থা?</h2></div>
+      <p>কোম্পানিগুলোর নিজেদের প্রকাশিত রিপোর্ট থেকে গত কয়েক বছরের আয়, বায়ার-ক্লায়েন্ট আর শেয়ারের হাল — আর এর মানে আপনার জন্য কী।</p>
+    </div>
+    <div class="mk-tabs" id="mkTabs"></div>
+    <div class="grid mk-wrap">
+      <div class="card">
+        <div class="mk-top"><div><b id="mkName" style="font-size:20px"></b><div class="muted" id="mkSince" style="font-size:13.5px"></div></div><span class="pill" id="mkMood"></span></div>
+        <div class="mk-kpis" id="mkKpis"></div>
+        <div class="mk-charts"><div><div class="mk-ct" id="mkC1t"></div><div id="mkC1"></div></div><div><div class="mk-ct" id="mkC2t"></div><div id="mkC2"></div></div></div>
+      </div>
+      <div class="card mk-mean">
+        <b style="font-size:17px">🧭 এর মানে আপনার জন্য</b>
+        <ul id="mkMean"></ul>
+      </div>
+    </div>
+    <div class="card mk-big">
+      <b style="font-size:17px">🌍 পুরো মার্কেটের ছবি (২০১৯ → ২০২৬)</b>
+      <div class="mk-rows" id="mkRev"></div>
+      <div class="mk-lessons">
+        <div><span>📈</span><p><b>২০২০–২১ ছিল সোনালি সময়।</b> কোভিডে অনলাইনে কাজ বেড়েছিল, দুই কোম্পানির শেয়ারই তখন সর্বোচ্চে ছিল।</p></div>
+        <div><span>🤖</span><p><b>২০২৬-এ আয় কমছে।</b> Fiverr আর Upwork দুটোরই আয় কমছে। সার্চ ট্রাফিক কমা আর AI-তে ছোট কাজ হয়ে যাওয়া বড় কারণ।</p></div>
+        <div><span>💎</span><p><b>তবু বড় ক্লায়েন্ট বাড়ছে।</b> বায়ার বা ক্লায়েন্ট কমলেও যারা আছেন তারা আগের চেয়ে বেশি খরচ করছেন। AI-জড়িত কাজ সব প্ল্যাটফর্মেই বাড়ছে।</p></div>
+        <div><span>🎯</span><p><b>শিক্ষা:</b> সস্তা কাজের দৌড়ে না থেকে একটা দক্ষতায় গভীর হোন, কাজে AI ব্যবহার শিখুন আর বড় প্রজেক্টের দিকে যান।</p></div>
+      </div>
+    </div>
+    <div class="disc">⚠️ <b>মনে রাখবেন:</b> এখানের সব সংখ্যা Fiverr, Upwork ও Freelancer Limited-এর প্রকাশিত রিপোর্ট আর অতীতের ডেটা বিশ্লেষণ করে বানানো (সর্বশেষ: ২০২৬-এর তৃতীয় প্রান্তিক)। ভবিষ্যৎ কেউ নিশ্চিত বলতে পারে না — কোনো কিছুই ১০০% না, মার্কেট যেকোনো সময় বদলাতে পারে। এটা শেয়ার কেনাবেচা বা চূড়ান্ত সিদ্ধান্তের পরামর্শ না। <b>চেষ্টা আমাদের, রিজিকের মালিক আল্লাহ।</b></div>
+  </section>
+
+  <section id="compare" class="reveal">
+    <div class="sec-h">
+      <div><div class="tag">For beginners</div><h2>নতুনদের জন্য কোন প্ল্যাটফর্ম?</h2></div>
+      <p>তিনটা প্ল্যাটফর্মে কাজ পাওয়ার নিয়ম আলাদা। নিচের তুলনা দেখুন, তারপর ৫টা প্রশ্নের উত্তর দিয়ে জেনে নিন আপনার জন্য কোনটা দিয়ে শুরু করা সহজ।</p>
+    </div>
+    <div class="card cmp-card"><div class="cmp-scroll"><table class="cmp" id="cmpTable"></table></div></div>
+    <div class="grid finder">
+      <div class="card" id="finder"></div>
+      <div class="card pc-card">
+        <b style="font-size:17px">⚖️ ভালো দিক / খারাপ দিক</b>
+        <div class="pc-tabs" id="pcTabs"></div>
+        <div class="pc-cols" id="pcBody"></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="fun" class="reveal">
+    <div class="sec-h">
+      <div><div class="tag">Play &amp; learn</div><h2>ফ্রিল্যান্সিং কুইজ 🎮</h2></div>
+      <p>১০টা প্রশ্ন, প্রতিটার পরে আসল তথ্যটা জানবেন। স্কোর শেয়ার করে বন্ধুদেরও খেলতে বলুন!</p>
+    </div>
+    <div class="grid fun">
+      <div class="card quiz" id="quiz"></div>
+      <div class="card facts">
+        <div class="facts-h"><b style="font-size:17px">💡 জানেন কি?</b><div><button class="btn sm" id="fPrev" aria-label="আগের">‹</button> <button class="btn sm" id="fNext" aria-label="পরের">›</button></div></div>
+        <div class="fact" id="fact"></div>
+        <div class="fdots" id="fDots"></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="start" class="reveal">
+    <div class="sec-h">
+      <div><div class="tag">Starter kit</div><h2>শুরু করার কাজের জিনিস</h2></div>
+      <p>কত রেট নেবেন তার হিসাব, আর প্রথম অর্ডারের জন্য ৩০ দিনের চেকলিস্ট। টিক দেওয়া অগ্রগতি এই ব্রাউজারেই সেভ থাকে।</p>
+    </div>
+    <div class="grid start">
+      <div class="card">
+        <b style="font-size:17px">💵 আমার রেট কত হওয়া উচিত?</b>
+        <div class="form-row" style="margin-top:12px">
+          <div><label class="fl">মাসে হাতে কত টাকা চান</label><input type="number" id="rtTarget" value="40000" min="0" step="1000"></div>
+          <div><label class="fl">মাসে কত ঘণ্টা ক্লায়েন্টের কাজ করবেন</label><input type="number" id="rtHours" value="80" min="1"></div>
+        </div>
+        <div class="form-row">
+          <div><label class="fl">প্ল্যাটফর্ম ফি (%)</label><input type="number" id="rtFee" value="20" min="0" max="60"></div>
+          <div><label class="fl">ডলার রেট (১ USD = ? টাকা)</label><input type="number" id="rtRate" value="120" min="1"></div>
+        </div>
+        <div class="rt-out" id="rtOut"></div>
+        <p class="caveat">শুধু ক্লায়েন্টের কাজের ঘণ্টা ধরুন। মেসেজ, প্রপোজাল আর শেখার সময় এর বাইরে। নতুন হলে এর চেয়ে একটু কমে শুরু করে প্রতি ৫–১০টা ভালো রিভিউর পর রেট বাড়ান।</p>
+      </div>
+      <div class="card">
+        <div class="ck-h"><b style="font-size:17px">🗓️ প্রথম অর্ডারের ৩০ দিনের চ্যালেঞ্জ</b><span id="ckPct" class="pill" style="color:var(--lime)">০%</span></div>
+        <div class="ck-bar"><i id="ckBar"></i></div>
+        <div id="ckList"></div>
+      </div>
+    </div>
+    <details class="src">
+      <summary>📚 তথ্যসূত্র</summary>
+      <ul>
+        <li><a href="https://www.fiverr.com/news/fiverr-q4-earnings-2025" target="_blank" rel="noopener">Fiverr — Fourth Quarter and Full Year 2025 Results</a> · <a href="https://www.fiverr.com/news/q3-2026-earnings" target="_blank" rel="noopener">Third Quarter 2026 Results</a></li>
+        <li><a href="https://investors.upwork.com/news-releases/news-release-details/upwork-reports-fourth-quarter-and-full-year-2025-financial" target="_blank" rel="noopener">Upwork — Q4 &amp; Full Year 2025</a> · <a href="https://investors.upwork.com/news-releases/news-release-details/upwork-reports-third-quarter-2026-financial-results" target="_blank" rel="noopener">Q3 2026</a> · <a href="https://www.upwork.com/resources/is-upwork-free" target="_blank" rel="noopener">Upwork pricing</a></li>
+        <li><a href="https://announcements.asx.com.au/asxpdf/20260728/pdf/0723ml7wxlkc9l.pdf" target="_blank" rel="noopener">Freelancer Limited — H1 FY26 results (ASX)</a></li>
+        <li><a href="https://www.thedailystar.net/node/3543351" target="_blank" rel="noopener">The Daily Star — Oxford Internet Institute: Bangladesh 2nd largest online labour supplier</a></li>
+        <li><a href="https://lightcastlepartners.com/?p=38527" target="_blank" rel="noopener">LightCastle Partners — AI &amp; Bangladesh's freelancers</a></li>
+      </ul>
+      <p class="caveat">শেয়ারের দাম প্রতিদিন বদলায় — এখানে দেওয়া দাম আনুমানিক (নভেম্বর ২০২৬)।</p>
+    </details>
+  </section>
+
   <section id="road" class="reveal">
     <div class="sec-h"><div><div class="tag">Coming next</div><h2>লাইভ ভার্সনে যা যোগ হবে</h2></div></div>
     <div class="grid road">
@@ -883,6 +1078,10 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
   <button data-go="know"><em>📚</em>জানুন</button>
   <button data-go="kit"><em>🧰</em>টুলকিট</button>
   <button data-go="calc"><em>💰</em>আয়</button>
+  <button data-go="market"><em>📊</em>মার্কেট</button>
+  <button data-go="compare"><em>🆚</em>তুলনা</button>
+  <button data-go="fun"><em>🎮</em>কুইজ</button>
+  <button data-go="start"><em>🗓️</em>শুরু</button>
 </div>
 <div class="vc" id="vc"><div class="vc-box">
   <span class="vc-dot"></span>
@@ -1737,6 +1936,188 @@ function boot(){
   })();
 }
 if(document.readyState==="loading") document.addEventListener("DOMContentLoaded",boot); else boot();
+})();
+</script>
+<script>
+(function(){
+const Q=s=>document.querySelector(s);
+const B=n=>String(n).replace(/\d/g,d=>"০১২৩৪৫৬৭৮৯"[d]);
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const SITE="https://freelanceradar-bd.pages.dev";
+
+/* ---------------- MARKET ---------------- */
+const MK={
+ fiverr:{name:"Fiverr",c:"#3ee6a0",since:"২০১০ · ইসরায়েল · শেয়ার: NYSE FVRR",mood:["বায়ার কমছে, খরচ বাড়ছে","var(--amber)"],
+  kpis:[["২০২৫ সালের আয়","$৪৩১M","▲ ১০%","up"],["২০২৬ (কোম্পানির অনুমান)","$৩৭৪–৩৮০M","▼ প্রায় ১২%","dn"],["অ্যাকটিভ বায়ার (সেপ্টে ২০২৬)","২৪ লাখ","▼ ২৬% (এক বছরে)","dn"],["বায়ার প্রতি বছরে খরচ","$৩৭৩","▲ ১৩%","up"],["$১,০০০+ প্রজেক্টের ভাগ","১৬%","বাড়ছে","up"],["শেয়ারের দাম","$৩২৩ → ~$১০","২০২১-এর চূড়া থেকে ~৯৭% নিচে","dn"]],
+  c1:["বার্ষিক আয় (মিলিয়ন ডলার)",["১৯","২০","২১","২২","২৩","২৪","২৫","২৬*"],[107.1,189.5,297.7,337.4,361.4,391.5,430.9,377],"$"],
+  c2:["অ্যাকটিভ বায়ার (লাখ)",["২০","২১","২২","২৩","২৪","২৫","সেপ্টে'২৬"],[34.2,42.2,42.8,40.8,36,31,24],""],
+  mean:[["📉","ছোট $৫–$৫০ অর্ডার দেওয়া বায়ার কমছে। ২০২২-এর চূড়া (প্রায় ৪৩ লাখ) থেকে এখন প্রায় ৪৪% কম।"],["💎","যারা থাকছেন তারা বেশি খরচ করছেন। বড় আর জটিল কাজের দিকে মার্কেট সরছে, $১,০০০+ প্রজেক্ট বাড়ছে।"],["🎯","নতুনদের জন্য: একটা নির্দিষ্ট নিশ বেছে নিন, ভালো পোর্টফোলিও বানান, প্যাকেজে ভ্যালু যোগ করুন। শুধু কম দামে টিকে থাকা কঠিন।"],["💸","বিক্রেতার ফি ২০%, তাই $১০০ অর্ডারে হাতে আসে $৮০।"]]},
+ upwork:{name:"Upwork",c:"#4de1ff",since:"২০১৫ (Elance + oDesk) · আমেরিকা · শেয়ার: NASDAQ UPWK",mood:["বড় ক্লায়েন্টের দিকে","var(--cyan)"],
+  kpis:[["২০২৫ সালের আয়","$৭৮৮M","রেকর্ড · ▲ ২%","up"],["২০২৬ (কোম্পানির অনুমান)","$৭৪২–৭৫০M","▼ ৫–৬%","dn"],["অ্যাকটিভ ক্লায়েন্ট (সেপ্টে ২০২৬)","৭.১৭ লাখ","২০২৩-এ ছিল ৮.৫১ লাখ","dn"],["ক্লায়েন্ট প্রতি খরচ","$৫,১০০+","রেকর্ড (২০২৫ শেষে)","up"],["AI-স্কিলের কাজ","~$৪৫০M/বছর","▲ ৫৫%","up"],["শেয়ারের দাম","~$৯–১০","২০২৬-এ ~৫৬% নিচে","dn"]],
+  c1:["বার্ষিক আয় (মিলিয়ন ডলার)",["১৯","২০","২১","২২","২৩","২৪","২৫","২৬*"],[300.6,373.6,502.8,618.3,689.1,769.3,787.8,746],"$"],
+  c2:["অ্যাকটিভ ক্লায়েন্ট (হাজার)",["২২","২৩","২৪","২৫","সেপ্টে'২৬"],[814,851,832,785,717],""],
+  mean:[["🏢","ক্লায়েন্টের সংখ্যা কমলেও প্রতি কন্ট্র্যাক্টের আকার রেকর্ড পরিমাণ বড়। ছোট কাজ কমছে, বড় আর লম্বা কাজ বাড়ছে।"],["🤖","AI-জড়িত কাজ সবচেয়ে দ্রুত বাড়ছে। Upwork-এর হিসাবে AI প্রজেক্টে ফ্রিল্যান্সাররা ঘণ্টায় গড়ে ৩৬% বেশি আয় করেন।"],["🎟️","প্রপোজাল পাঠাতে Connects লাগে ($০.১৫ করে, প্রতি প্রপোজালে সাধারণত ৬–১৬টা)। শুরুতে কিছু খরচ ধরে রাখুন।"],["💸","ফ্রিল্যান্সার ফি এখন ০–১৫%, কন্ট্র্যাক্ট অনুযায়ী আলাদা। প্রপোজাল পাঠানোর আগেই দেখায়।"]]},
+ freelancer:{name:"Freelancer.com",c:"#8b7bff",since:"২০০৯ · অস্ট্রেলিয়া · শেয়ার: ASX FLN",mood:["ছোট, চাপে আছে","var(--red)"],
+  kpis:[["২০২৫ সালের আয়","A$৫৫.৩M","▲ ৪%","up"],["২০২৬ প্রথম ছয় মাস","A$২৩.৯M","▼ ১২%","dn"],["শুধু ফ্রিল্যান্স মার্কেটপ্লেস","A$১৪.৯M","▼ ২৩% (H1 ২০২৬)","dn"],["গড় প্রজেক্টের সাইজ","US$৪১৩","▲ ১৯% (২০২৫)","up"],["AI-জড়িত কাজ","~৫%","মোট ভলিউমের","fl8"],["শেয়ারের দাম","~A$০.২","ছোট কোম্পানি","fl8"]],
+  c1:["বার্ষিক আয় (মিলিয়ন অস্ট্রেলিয়ান ডলার)",["২২","২৩","২৪","২৫"],[55.7,53.3,53.1,55.3],"A$"],
+  c2:["তিন প্ল্যাটফর্মের ২০২৫ সালের আয় ($M)",["Fiverr","Upwork","Freelancer*"],[430.9,787.8,39.2],"$"],
+  mean:[["📏","তিনটার মধ্যে সবচেয়ে ছোট। আয় Upwork-এর ২০ ভাগের ১ ভাগের মতো, আর গ্রুপের আয়ের বড় অংশ Escrow.com আর Loadshift থেকে আসে।"],["🏁","বিড করে কাজ নিতে হয়। ২০২৪-এ প্রতি প্রজেক্টে গড়ে ৪৫টা বিড পড়ত, তাই প্রতিযোগিতা অনেক।"],["🧪","কনটেস্টে অংশ নিয়ে পোর্টফোলিও বানানো যায়, কিন্তু একটা কনটেস্টে গড়ে শত শত এন্ট্রি জমা পড়ে।"],["🧭","শেখার জায়গা হিসেবে ভালো, তবে শুধু এটার ওপর নির্ভর না করাই নিরাপদ।"]]}
+};
+function svgBars(lbl,vals,color,pre,guessLast){
+  const W=320,H=170,pad=22,max=Math.max(...vals)*1.15,n=vals.length,bw=(W-pad)/n;
+  let s=`<svg viewBox="0 0 ${W} ${H}" role="img">`;
+  vals.forEach((v,i)=>{const h=(H-44)*v/max,x=pad/2+i*bw+bw*.16,w=bw*.68,y=H-24-h;const g=guessLast&&i===n-1;
+    s+=`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="5" fill="${color}" opacity="${g?.45:.9}" ${g?'stroke="'+color+'" stroke-dasharray="4 3"':''}/>`;
+    s+=`<text x="${x+w/2}" y="${y-5}" text-anchor="middle" font-size="10.5" fill="#cfd8e8">${B(v>=100?Math.round(v):v.toFixed?(+v.toFixed(1)):v)}</text>`;
+    s+=`<text x="${x+w/2}" y="${H-7}" text-anchor="middle" font-size="10.5" fill="#8b97ad">${lbl[i]}</text>`;});
+  return s+`</svg>`;
+}
+let mkCur="fiverr";
+function renderMk(){
+  const m=MK[mkCur];
+  Q("#mkTabs").innerHTML=Object.entries(MK).map(([k,v])=>`<button data-k="${k}" class="${k===mkCur?"on":""}" style="--c:${v.c}">${v.name}</button>`).join("");
+  Q("#mkTabs").querySelectorAll("button").forEach(b=>b.onclick=()=>{mkCur=b.dataset.k;renderMk();});
+  Q("#mkName").innerHTML=`<span style="color:${m.c}">●</span> ${m.name}`; Q("#mkSince").textContent=m.since;
+  const md=Q("#mkMood"); md.textContent=m.mood[0]; md.style.color=m.mood[1];
+  Q("#mkKpis").innerHTML=m.kpis.map(k=>`<div class="kpi"><span>${k[0]}</span><b>${k[1]}</b><i class="${k[3]}">${k[2]}</i></div>`).join("");
+  Q("#mkC1t").textContent=m.c1[0]+(m.c1[1].some(x=>x.includes("*"))?" · *২০২৬ = কোম্পানির অনুমান":"");
+  Q("#mkC1").innerHTML=svgBars(m.c1[1],m.c1[2],m.c,m.c1[3],m.c1[1][m.c1[1].length-1].includes("*"));
+  Q("#mkC2t").textContent=m.c2[0]+(mkCur==="freelancer"?" · *USD-এ রূপান্তরিত":"");
+  Q("#mkC2").innerHTML=mkCur==="freelancer"?svgBars(m.c2[1],m.c2[2],"#8b7bff"):svgBars(m.c2[1],m.c2[2],m.c);
+  Q("#mkMean").innerHTML=m.mean.map(x=>`<li data-i="${x[0]}">${x[1]}</li>`).join("");
+}
+function renderRev(){
+  const yrs=["২০১৯","২০২০","২০২১","২০২২","২০২৩","২০২৪","২০২৫","২০২৬*"];
+  const rows=[["Fiverr","#3ee6a0",MK.fiverr.c1[2]],["Upwork","#4de1ff",MK.upwork.c1[2]]];
+  const max=800;
+  Q("#mkRev").innerHTML=rows.map(r=>`<div class="mk-row"><div class="nm"><span style="color:${r[1]}">●</span> ${r[0]}</div><div class="bars">${r[2].map((v,i)=>`<div class="${i===7?"g":""}" style="height:${Math.max(4,v/max*100)}%;background:${r[1]};opacity:${i===7?.55:.85}"><span>${B(Math.round(v))}</span></div>`).join("")}</div></div>`).join("")
+   +`<div class="mk-yrs"><div class="muted" style="font-size:11.5px">আয় $M</div><div>${yrs.map(y=>`<span>${y}</span>`).join("")}</div></div>`
+   +`<p class="caveat" style="margin-top:6px">*২০২৬ = কোম্পানির নিজের অনুমান (Fiverr $৩৭৪–৩৮০M, Upwork $৭৪২–৭৫০M)। Freelancer.com অনেক ছোট (২০২৫-এ প্রায় US$৩৯M), তাই এই চার্টে রাখা হয়নি।</p>`;
+}
+
+/* ---------------- COMPARE ---------------- */
+const CMP=[["","<span style='color:#3ee6a0'>●</span> Fiverr","<span style='color:#4de1ff'>●</span> Upwork","<span style='color:#8b7bff'>●</span> Freelancer.com"],
+ ["কাজ পাওয়ার ধরন","গিগ (সার্ভিসের প্যাকেজ) বানিয়ে রাখেন, বায়ার নিজে এসে অর্ডার দেন","ক্লায়েন্টের পোস্ট করা জবে প্রপোজাল পাঠান","প্রজেক্টে বিড করেন বা কনটেস্টে অংশ নেন"],
+ ["শুরু করার খরচ","ফ্রি","ফ্রি, তবে প্রপোজালে Connects লাগে (মাসে ১০টা ফ্রি, পরে $০.১৫ করে)","ফ্রি, মাসে সীমিত বিড; বেশি বিডের জন্য মেম্বারশিপ"],
+ ["ফ্রিল্যান্সারের ফি","২০%","০–১৫% (কন্ট্র্যাক্ট অনুযায়ী)","সাধারণত ১০% (ফিক্সড প্রজেক্টে কমপক্ষে $৫)"],
+ ["প্রোফাইল অনুমোদন","সাধারণত সরাসরি চালু হয়","প্রোফাইল রিভিউ হয়, সবসময় অনুমোদন পাওয়া যায় না","সহজ"],
+ ["প্রথম অর্ডার","গিগ র‍্যাঙ্ক হতে সময় লাগে, ধৈর্য দরকার","ভালো প্রপোজাল লিখতে পারলে দ্রুত সম্ভব","প্রতিযোগিতা অনেক, কম দামের বিড বেশি"],
+ ["সবচেয়ে মানানসই","ডিজাইন, ভিডিও, লেখা, বই ফরম্যাটিং — যে সার্ভিস প্যাকেজ করা যায়","ডেভেলপমেন্ট, মার্কেটিং, VA, দীর্ঘমেয়াদি ও ঘণ্টাভিত্তিক কাজ","ছোট প্রজেক্ট, কনটেস্ট দিয়ে শেখা"],
+ ["মার্কেটের হাল (২০২৬)","<span class='dn'>বায়ার কমছে</span>, <span class='up'>বায়ার প্রতি খরচ বাড়ছে</span>","<span class='dn'>ক্লায়েন্ট কমছে</span>, <span class='up'>বড় কন্ট্র্যাক্ট বাড়ছে</span>","<span class='dn'>ছোট মার্কেট, আয় কমছে</span>"],
+ ["টাকা দেশে আনা","Payoneer","Payoneer বা সরাসরি দেশের ব্যাংক","Payoneer সহ কয়েকটা উপায়"]];
+const PC={fiverr:{c:"#3ee6a0",n:"Fiverr",p:["প্রপোজাল লিখতে হয় না, বায়ার নিজে আসেন","প্যাকেজ আর দাম নিজে ঠিক করেন","সার্চে ভালো র‍্যাঙ্ক পেলে নিয়মিত অর্ডার আসে","শুরু করতে কোনো খরচ নেই"],m:["ফি বেশি (২০%)","নতুন গিগ র‍্যাঙ্ক হতে সময় লাগে","বায়ার কমছে, প্রতিযোগিতা বাড়ছে","অ্যালগরিদম বদলালে অর্ডার হঠাৎ কমতে পারে"]},
+ upwork:{c:"#4de1ff",n:"Upwork",p:["বড় আর লম্বা মেয়াদি ক্লায়েন্ট পাওয়া যায়","ঘণ্টাভিত্তিক কাজে আয় বেশি হতে পারে","নিজে কাজ খুঁজে নেওয়া যায়, অপেক্ষা করতে হয় না","ফি তুলনামূলক কম (০–১৫%)"],m:["Connects কিনতে হয়, প্রপোজাল বিফলে গেলে খরচ যায়","প্রোফাইল অনুমোদন পাওয়া কঠিন হতে পারে","ভালো ইংরেজি আর কলে কথা বলার দক্ষতা দরকার","ক্লায়েন্ট কমছে"]},
+ freelancer:{c:"#8b7bff",n:"Freelancer.com",p:["সহজে শুরু করা যায়","কনটেস্ট দিয়ে পোর্টফোলিও বানানো যায়","ছোট প্রজেক্ট বেশি, শেখার জায়গা"],m:["প্রতি প্রজেক্টে অনেক বিড (গড়ে ৪৫টা)","দাম কমানোর প্রতিযোগিতা বেশি","মার্কেট ছোট হচ্ছে","বেশি বিডের জন্য মেম্বারশিপ লাগে"]}};
+let pcCur="fiverr";
+function renderCmp(){
+  Q("#cmpTable").innerHTML=`<thead><tr>${CMP[0].map(h=>`<th>${h}</th>`).join("")}</tr></thead><tbody>${CMP.slice(1).map(r=>`<tr>${r.map(c=>`<td>${c}</td>`).join("")}</tr>`).join("")}</tbody>`;
+}
+function renderPc(){
+  Q("#pcTabs").innerHTML=Object.entries(PC).map(([k,v])=>`<button data-k="${k}" class="${k===pcCur?"on":""}" style="--c:${v.c}">${v.n}</button>`).join("");
+  Q("#pcTabs").querySelectorAll("button").forEach(b=>b.onclick=()=>{pcCur=b.dataset.k;renderPc();});
+  const v=PC[pcCur]; Q("#pcBody").innerHTML=`<div><h5 class="up">✅ ভালো দিক</h5><ul>${v.p.map(x=>`<li>${x}</li>`).join("")}</ul></div><div><h5 class="dn">⚠️ খারাপ দিক</h5><ul>${v.m.map(x=>`<li>${x}</li>`).join("")}</ul></div>`;
+}
+const FQ=[["আপনার কাজটা কেমন?",[["প্যাকেজ করা যায় — লোগো, ভিডিও এডিট, বই ফরম্যাট, লেখা",{f:3}],["লম্বা বা ঘণ্টাভিত্তিক — ডেভেলপমেন্ট, VA, মার্কেটিং",{u:3}],["ছোট কাজ বা কনটেস্টে হাত পাকাতে চাই",{l:3}]]],
+ ["ইংরেজিতে লেখা আর কলে কথা বলা কেমন পারেন?",[["লিখতে পারি, কলেও সমস্যা নেই",{u:2,f:1}],["লিখতে পারি, কলে একটু দ্বিধা",{f:2,l:1}],["সহজ ইংরেজিতে চালিয়ে নিই",{f:1,l:2}]]],
+ ["শুরুতে কিছু খরচ করতে পারবেন?",[["না, একদম ফ্রিতে শুরু করতে চাই",{f:2,l:1}],["মাসে ১০–২০ ডলার খরচ করতে পারব",{u:2}]]],
+ ["কাজ পাওয়ার কোন পদ্ধতি পছন্দ?",[["গিগ সাজিয়ে রাখব, বায়ার আসবে",{f:3}],["নিজে খুঁজে প্রপোজাল পাঠাব",{u:3}],["প্রতিযোগিতায় নেমে জিততে ভালো লাগে",{l:3}]]],
+ ["আপনার অভিজ্ঞতা বা পোর্টফোলিও কেমন?",[["ভালো পোর্টফোলিও আছে",{u:2,f:1}],["কিছু স্যাম্পল আছে",{f:2,u:1}],["একদম নতুন",{f:1,l:2}]]]];
+let fStep=0,fSc={f:0,u:0,l:0};
+function renderFinder(){
+  const el=Q("#finder");
+  if(fStep<FQ.length){const [q,opts]=FQ[fStep];
+    el.innerHTML=`<b style="font-size:17px">🧩 আমার জন্য কোন প্ল্যাটফর্ম?</b><div class="fprog">${FQ.map((_,i)=>`<i class="${i<=fStep?"on":""}"></i>`).join("")}</div><div class="fq">${B(fStep+1)}. ${q}</div><div class="fopts">${opts.map((o,i)=>`<button data-i="${i}">${o[0]}</button>`).join("")}</div>`;
+    el.querySelectorAll(".fopts button").forEach(b=>b.onclick=()=>{const w=opts[+b.dataset.i][1];for(const k in w)fSc[k]+=w[k];fStep++;renderFinder();});
+  } else {
+    const nm={f:["Fiverr","#3ee6a0","গিগ বানিয়ে শুরু করুন। একটা নির্দিষ্ট সার্ভিস, পরিষ্কার ৩টা প্যাকেজ আর ভালো স্যাম্পল দিয়ে।"],u:["Upwork","#4de1ff","প্রোফাইল নিখুঁত করুন। প্রতিদিন কয়েকটা মানানসই জবে ক্লায়েন্টের সমস্যা ধরে ছোট, নিজের ভাষায় প্রপোজাল পাঠান।"],l:["Freelancer.com","#8b7bff","ছোট প্রজেক্ট আর কনটেস্ট দিয়ে হাত পাকান, পোর্টফোলিও বানান। তারপর অন্য প্ল্যাটফর্মেও যান।"]};
+    const tot=fSc.f+fSc.u+fSc.l||1; const ord=Object.keys(fSc).sort((a,b)=>fSc[b]-fSc[a]); const top=nm[ord[0]];
+    el.innerHTML=`<b style="font-size:17px">🧩 আপনার ফলাফল</b><div class="fres"><div class="muted" style="margin-top:8px">শুরু করার জন্য সবচেয়ে মানানসই</div><h3 style="color:${top[1]}">${top[0]}</h3><p style="font-size:14.5px">${top[2]}</p>
+      ${ord.map(k=>`<div class="fbar"><span>${nm[k][0]}</span><div><i style="width:${Math.round(fSc[k]/tot*100)}%;background:${nm[k][1]}"></i></div><b>${B(Math.round(fSc[k]/tot*100))}%</b></div>`).join("")}
+      <p class="caveat" style="margin-top:10px">এটা শুধু একটা প্রাথমিক ধারণা। অনেকেই দুটো প্ল্যাটফর্মে একসাথে কাজ করেন: একটায় শুরু করে পরে অন্যটায় যান। কোনো প্ল্যাটফর্মই সফলতার গ্যারান্টি দেয় না।</p>
+      <button class="btn sm" id="fAgain" style="margin-top:8px">↺ আবার করুন</button></div>`;
+    Q("#fAgain").onclick=()=>{fStep=0;fSc={f:0,u:0,l:0};renderFinder();};
+  }
+}
+
+/* ---------------- QUIZ ---------------- */
+const QZ=[
+ ["Fiverr নামটা কোথা থেকে এসেছে?",["প্রতিষ্ঠাতার নাম থেকে","শুরুতে প্রতিটা কাজের দাম ছিল $৫ (fiver)","পাঁচজন মিলে শুরু করেছিলেন","৫টা দেশে চালু হয়েছিল"],1,"শুরুর দিকে Fiverr-এ প্রতিটা গিগের দাম ছিল ৫ ডলার। ইংরেজিতে ৫ ডলারের নোটকে বলে ‘fiver’, সেখান থেকেই নাম।"],
+ ["Upwork কোন দুই কোম্পানি মিলে তৈরি?",["Elance + oDesk","Guru + PeoplePerHour","Toptal + Fiverr","Freelancer + Escrow"],0,"২০১৩ সালে Elance আর oDesk এক হয়, ২০১৫ সালে নতুন নাম হয় Upwork।"],
+ ["অক্সফোর্ড ইন্টারনেট ইনস্টিটিউটের হিসাবে অনলাইন শ্রমের জোগানে বাংলাদেশ বিশ্বে কততম?",["প্রথম","দ্বিতীয়","পঞ্চম","দশম"],1,"ভারতের (২৪%) পরেই বাংলাদেশ (১৬%)। সেলস ও মার্কেটিং সাপোর্টের কাজে বাংলাদেশ ছিল শীর্ষে।"],
+ ["Fiverr-এ একটা অর্ডার থেকে বিক্রেতার কাছ থেকে কত % কাটে?",["৫%","১০%","২০%","৩০%"],2,"Fiverr বিক্রেতার আয় থেকে ২০% রাখে। মানে $১০০ অর্ডারে হাতে আসে $৮০।"],
+ ["Upwork-এ প্রপোজাল পাঠাতে কী লাগে?",["Coins","Connects","Credits","Tokens"],1,"প্রপোজাল পাঠাতে Connects লাগে। মাসে ১০টা ফ্রি পাওয়া যায়, এর বেশি লাগলে প্রতিটা $০.১৫।"],
+ ["Upwork-এ ফ্রিল্যান্সারের সার্ভিস ফি এখন কেমন?",["সবসময় ২০%","সবসময় ১০%","কন্ট্র্যাক্ট অনুযায়ী ০–১৫%","কোনো ফি নেই"],2,"২০২৫ সালের মে থেকে ফি কন্ট্র্যাক্ট অনুযায়ী ০–১৫%, প্রপোজাল পাঠানোর আগেই দেখায়।"],
+ ["২০২৬-এর সেপ্টেম্বরে Fiverr-এ অ্যাকটিভ বায়ার প্রায় কতজন?",["৮০ লাখ","৪৩ লাখ","২৪ লাখ","৫ লাখ"],2,"প্রায় ২৪ লাখ, এক বছরে ২৬% কম। তবে প্রত্যেক বায়ার গড়ে বছরে $৩৭৩ খরচ করছেন, যা আগের চেয়ে বেশি।"],
+ ["Fiverr-এর শেয়ারের দাম সবচেয়ে বেশি ছিল কোন বছর?",["২০১৯","২০২১","২০২৪","২০২৬"],1,"২০২১-এর ফেব্রুয়ারিতে দাম ছিল ৩২৩ ডলারের বেশি, কোভিডের সময় অনলাইন কাজ বেড়ে যাওয়ায়। ২০২৬-এ দাম ১০ ডলারের আশেপাশে।"],
+ ["২০২৫ সালে তিনটার মধ্যে সবচেয়ে বেশি আয় করেছে কোন প্ল্যাটফর্ম?",["Fiverr","Upwork","Freelancer.com","তিনটাই সমান"],1,"Upwork: প্রায় $৭৮৮ মিলিয়ন। Fiverr প্রায় $৪৩১ মিলিয়ন, Freelancer.com প্রায় US$৩৯ মিলিয়ন।"],
+ ["শীতকালে নিউইয়র্কে সকাল ৯টা মানে বাংলাদেশে কয়টা?",["সকাল ৯টা","বিকেল ৩টা","রাত ৮টা","রাত ২টা"],2,"শীতে নিউইয়র্ক বাংলাদেশের চেয়ে ১১ ঘণ্টা পিছিয়ে থাকে, তাই ওদের সকাল ৯টা মানে আমাদের রাত ৮টা। গরমকালে (ডেলাইট সেভিং) পার্থক্য ১০ ঘণ্টা।"],
+ ["সৌদি আরবে সাপ্তাহিক ছুটি কোন দুই দিন?",["শনি–রবি","শুক্র–শনি","বৃহস্পতি–শুক্র","রবি–সোম"],1,"সৌদিতে শুক্র–শনি ছুটি, রবিবার অফিস খোলা। আরব আমিরাতে এখন শনি–রবি।"],
+ ["ক্লায়েন্টের কাছ থেকে প্ল্যাটফর্মের বাইরে পেমেন্ট নিলে কী হতে পারে?",["কিছুই হয় না","বোনাস পাওয়া যায়","অ্যাকাউন্ট সাসপেন্ড বা ব্যান হতে পারে","রেটিং বাড়ে"],2,"প্ল্যাটফর্মের বাইরে লেনদেন নিয়ম ভাঙা। অ্যাকাউন্ট চিরতরে বন্ধ হয়ে যেতে পারে, আর এটাই সবচেয়ে সাধারণ স্ক্যামের ফাঁদ।"],
+ ["২০২৪-এ Freelancer.com-এ প্রতি প্রজেক্টে গড়ে কয়টা বিড পড়ত?",["৫টা","১৫টা","৪৫টা","৫০০টা"],2,"গড়ে প্রায় ৪৫টা বিড। তাই প্রথম কয়েক লাইনে ক্লায়েন্টের সমস্যার কথা বলতে না পারলে বিড চোখে পড়ে না।"],
+ ["Upwork-এর হিসাবে AI প্রজেক্টে কাজ করা ফ্রিল্যান্সাররা ঘণ্টায় গড়ে কত বেশি আয় করেন?",["৫%","১৫%","৩৬%","২০০%"],2,"প্রায় ৩৬% বেশি (Upwork ২০২৫ রিপোর্ট)। নিজের স্কিলের সাথে AI ব্যবহার শেখা এখন বড় সুবিধা।"],
+ ["বাংলাদেশে আনুমানিক কতজন ফ্রিল্যান্সার আছেন (শিল্পখাতের হিসাব)?",["৫০ হাজার","৬.৫ লাখ","৫০ লাখ","২ কোটি"],1,"বিভিন্ন হিসাবে প্রায় ৬.৫ লাখ নিবন্ধিত ফ্রিল্যান্সার, যাদের বড় অংশ নিয়মিত কাজ করেন।"],
+ ["Thanksgiving কোন দেশের বড় ছুটি, যার পরদিন Black Friday?",["যুক্তরাজ্য","আমেরিকা","অস্ট্রেলিয়া","জার্মানি"],1,"আমেরিকায় নভেম্বরের চতুর্থ বৃহস্পতিবার Thanksgiving। পরদিন Black Friday, ই-কমার্সের কাজের সবচেয়ে বড় মৌসুম।"]];
+let qz=null;
+function startQuiz(){const idx=[...QZ.keys()].sort(()=>Math.random()-.5).slice(0,10);qz={idx,i:0,score:0,ans:false};renderQuiz();}
+function badge(s){return s>=10?["🏆 টপ রেটেড প্রো","একদম নিখুঁত!"]:s>=8?["🚀 লেভেল ২ সেলার","দারুণ জানেন!"]:s>=6?["⭐ রাইজিং স্টার","ভালো, আরেকটু বাকি!"]:s>=4?["🌱 নতুন সেলার","শেখার ভালো শুরু!"]:["🐣 নবাগত","আবার চেষ্টা করুন, মজার তথ্য শিখবেন!"];}
+function renderQuiz(){
+  const el=Q("#quiz");
+  if(!qz){el.innerHTML=`<div class="qz-end"><div style="font-size:54px">🎮</div><div class="qz-badge">কতটা জানেন ফ্রিল্যান্সিং মার্কেট?</div><p class="muted">১০টা মজার প্রশ্ন · প্রতিটার পর আসল তথ্য</p><button class="btn pri" id="qzGo" style="margin-top:14px">শুরু করুন →</button></div>`;Q("#qzGo").onclick=startQuiz;return;}
+  if(qz.i>=qz.idx.length){const [b,t]=badge(qz.score);const txt=`আমি FreelanceRadar BD-এর ফ্রিল্যান্সিং কুইজে ${B(qz.score)}/১০ পেয়েছি — ${b} 🎯 আপনি কত পাবেন? ${SITE}/#fun`;
+    el.innerHTML=`<div class="qz-end"><div class="muted">আপনার স্কোর</div><div class="qz-score">${B(qz.score)}/১০</div><div class="qz-badge">${b}</div><p class="muted">${t}</p>
+     <div class="qz-share"><a class="btn sm" target="_blank" rel="noopener" href="https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent(SITE+"/#fun")}&quote=${encodeURIComponent(txt)}">Facebook-এ শেয়ার</a><a class="btn sm" target="_blank" rel="noopener" href="https://wa.me/?text=${encodeURIComponent(txt)}">WhatsApp</a><button class="btn sm" id="qzCopy">📋 কপি</button><button class="btn sm pri" id="qzAgain">↺ আবার খেলুন</button></div></div>`;
+    Q("#qzAgain").onclick=startQuiz; Q("#qzCopy").onclick=()=>{(navigator.clipboard?navigator.clipboard.writeText(txt):Promise.reject()).then(()=>Q("#qzCopy").textContent="✅ কপি হয়েছে").catch(()=>prompt("কপি করুন:",txt));};
+    return;}
+  const [q,opts,ok,ex]=QZ[qz.idx[qz.i]];
+  el.innerHTML=`<div class="qz-h"><span>প্রশ্ন ${B(qz.i+1)}/১০</span><span>স্কোর: <b style="color:var(--lime)">${B(qz.score)}</b></span></div><div class="ck-bar" style="margin:8px 0 0"><i style="width:${qz.i*10}%"></i></div>
+    <div class="qz-q">${q}</div><div class="qz-o">${opts.map((o,i)=>`<button data-i="${i}">${o}</button>`).join("")}</div><div id="qzEx"></div>`;
+  el.querySelectorAll(".qz-o button").forEach(b=>b.onclick=()=>{
+    const pick=+b.dataset.i; el.querySelectorAll(".qz-o button").forEach((x,i)=>{x.disabled=true;if(i===ok)x.classList.add("ok");});
+    if(pick===ok)qz.score++; else b.classList.add("no");
+    Q("#qzEx").innerHTML=`<div class="qz-ex">${pick===ok?"✅ ঠিক!":"❌ হয়নি।"} ${ex}</div><button class="btn sm pri" id="qzNext" style="margin-top:12px">${qz.i===9?"ফলাফল দেখুন":"পরের প্রশ্ন →"}</button>`;
+    Q("#qzNext").onclick=()=>{qz.i++;renderQuiz();};
+  });
+}
+
+/* ---------------- FACTS ---------------- */
+const FACTS=[["🇧🇩","অনলাইন শ্রমের জোগানে বাংলাদেশ বিশ্বে দ্বিতীয়, ভারতের পরেই।","সূত্র: Oxford Internet Institute"],
+ ["💵","Fiverr নামটা এসেছে ৫ ডলারের নোট (fiver) থেকে। শুরুতে সব কাজের দাম ছিল $৫।",""],
+ ["🤝","Upwork আসলে দুই পুরনো প্রতিদ্বন্দ্বী Elance আর oDesk মিলে বানানো, ২০১৫ সালে নতুন নাম।",""],
+ ["📉","Fiverr-এর শেয়ার ২০২১-এ ছিল ৩২৩ ডলারের বেশি, ২০২৬-এ ১০ ডলারের আশেপাশে। মার্কেটের ওঠানামা এতটাই বড় হতে পারে।","শেয়ারের দাম প্রতিদিন বদলায়"],
+ ["💎","Fiverr-এ বায়ার কমলেও প্রত্যেক বায়ার বছরে গড়ে $৩৭৩ খরচ করছেন, যা আগের চেয়ে ১৩% বেশি।","সেপ্টেম্বর ২০২৬"],
+ ["🤖","Upwork-এ AI প্রজেক্টে কাজ করা ফ্রিল্যান্সাররা ঘণ্টায় গড়ে ৩৬% বেশি আয় করেন।","Upwork ২০২৫ রিপোর্ট"],
+ ["🦾","Upwork-এ এখন AI এজেন্টরাও ‘ক্লায়েন্ট’! মাত্র কয়েক মাসে প্রায় ৫ কোটি রিকোয়েস্ট পাঠিয়েছে।","Upwork Q3 2026"],
+ ["🏁","Freelancer.com-এ ২০২৪-এ প্রতি প্রজেক্টে গড়ে ৪৫টা বিড পড়ত। প্রথম দুই লাইনেই ক্লায়েন্টের মনোযোগ কাড়তে হয়।",""],
+ ["👩‍💻","বাংলাদেশের ফ্রিল্যান্সারদের মাত্র প্রায় ৯% নারী (২০২৪)। এখানে অনেক জায়গা খালি!","সূত্র: জাহাঙ্গীরনগর বিশ্ববিদ্যালয় জার্নাল"],
+ ["🕘","শীতে নিউইয়র্কের সকাল ৯টা মানে বাংলাদেশে রাত ৮টা, তাই রাতের প্রথম ভাগই অনেকের ‘গোল্ডেন আওয়ার’।","উপরের লাইভ ক্লকে দেখুন"]];
+let fI=0,fT=null;
+function renderFact(){const f=FACTS[fI];Q("#fact").innerHTML=`<div class="em">${f[0]}</div><p>${f[1]}</p>${f[2]?`<small>${f[2]}</small>`:""}`;Q("#fDots").innerHTML=FACTS.map((_,i)=>`<i class="${i===fI?"on":""}"></i>`).join("");}
+function nextFact(d){fI=(fI+d+FACTS.length)%FACTS.length;renderFact();clearInterval(fT);fT=setInterval(()=>nextFact(1),9000);}
+
+/* ---------------- RATE + CHECKLIST ---------------- */
+function renderRate(){
+  const t=+Q("#rtTarget").value||0,h=Math.max(1,+Q("#rtHours").value||1),f=Math.min(90,+Q("#rtFee").value||0),r=Math.max(1,+Q("#rtRate").value||1);
+  const net=t/r, gross=net/(1-f/100), hr=gross/h;
+  Q("#rtOut").innerHTML=`<div style="margin:0;color:var(--mut)">ঘণ্টায় অন্তত</div><b>$${B(hr.toFixed(1))}</b><div>মাসে মোট বিল করতে হবে প্রায় $${B(Math.round(gross))} (ফি বাদ দিলে হাতে $${B(Math.round(net))})। ৫ ঘণ্টার একটা প্রজেক্টের দাম হবে প্রায় $${B(Math.round(hr*5))}।</div>`;
+}
+const CK=[["একটা প্ল্যাটফর্ম আর একটা স্কিল বেছে নিন","উপরের ‘আমার জন্য কোন প্ল্যাটফর্ম?’ দেখে"],["সফল ৫টা প্রোফাইল বা গিগ খুঁটিয়ে দেখুন","তারা কী লিখেছে, কত দাম রেখেছে"],["৩টা স্যাম্পল কাজ বানান","কাল্পনিক ক্লায়েন্টের জন্য হলেও চলবে"],["প্রোফাইল ছবি, টাইটেল আর পরিচিতি লিখুন","ক্লায়েন্টের সমস্যা দিয়ে শুরু করুন, নিজের কথা পরে"],["প্রথম গিগ বা প্রোফাইল প্রকাশ করুন","কিওয়ার্ডসহ পরিষ্কার টাইটেল দিন"],["Payoneer অ্যাকাউন্ট খুলে রাখুন","টাকা দেশে আনার জন্য"],["ক্লায়েন্টের অফিস টাইমে অনলাইনে থাকুন","লাইভ ক্লক আর গোল্ডেন আওয়ার দেখে"],["১০টা মানানসই জবে প্রপোজাল বা অফার পাঠান","কপি-পেস্ট নয়, প্রতিটা আলাদা করে"],["প্রথম অর্ডারে সময়ের আগেই ডেলিভারি দিন","আর সৎ রিভিউ চান"],["৫টা রিভিউর পর রেট একটু বাড়ান","‘আমার রেট কত হওয়া উচিত?’ হিসাব দেখে"]];
+function ckLoad(){try{return JSON.parse(localStorage.getItem("frbd_ck")||"[]")}catch(e){return []}}
+function ckSave(v){try{localStorage.setItem("frbd_ck",JSON.stringify(v))}catch(e){}}
+function renderCk(){
+  const done=ckLoad();
+  Q("#ckList").innerHTML=CK.map((c,i)=>`<label class="ck-item ${done.includes(i)?"done":""}"><input type="checkbox" data-i="${i}" ${done.includes(i)?"checked":""}><span>${B(i+1)}. ${c[0]}<small>${c[1]}</small></span></label>`).join("");
+  const p=Math.round(done.length/CK.length*100); Q("#ckBar").style.width=p+"%"; Q("#ckPct").textContent=B(p)+"%"+(p===100?" 🎉":"");
+  Q("#ckList").querySelectorAll("input").forEach(x=>x.onchange=()=>{let d=ckLoad();const i=+x.dataset.i;d=x.checked?[...new Set([...d,i])]:d.filter(y=>y!==i);ckSave(d);renderCk();});
+}
+
+function init(){
+  if(!Q("#market"))return;
+  renderMk(); renderRev(); renderCmp(); renderPc(); renderFinder(); renderQuiz(); renderFact();
+  Q("#fPrev").onclick=()=>nextFact(-1); Q("#fNext").onclick=()=>nextFact(1); fT=setInterval(()=>nextFact(1),9000);
+  const cr=Q("#cRate"); if(cr&&+cr.value) Q("#rtRate").value=cr.value; setTimeout(()=>{if(cr&&+cr.value)Q("#rtRate").value=cr.value;renderRate();},2500);
+  ["#rtTarget","#rtHours","#rtFee","#rtRate"].forEach(s=>Q(s).addEventListener("input",renderRate)); renderRate(); renderCk();
+}
+if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",init);else init();
 })();
 </script>
 </body>
