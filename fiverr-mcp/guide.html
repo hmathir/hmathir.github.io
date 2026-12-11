@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="bn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fiverr MCP + Claude — ফ্রিল্যান্সারদের জন্য সহজ গাইড</title>
+<style>
+@font-face{font-family:HS;src:url(fonts/hind-siliguri-bengali-400-normal.woff2);font-weight:400}
+@font-face{font-family:HS;src:url(fonts/hind-siliguri-bengali-600-normal.woff2);font-weight:600}
+@font-face{font-family:HS;src:url(fonts/hind-siliguri-bengali-700-normal.woff2);font-weight:700}
+@font-face{font-family:HS;src:url(fonts/hind-siliguri-latin-400-normal.woff2);font-weight:400}
+@font-face{font-family:HS;src:url(fonts/hind-siliguri-latin-600-normal.woff2);font-weight:600}
+@font-face{font-family:HS;src:url(fonts/hind-siliguri-latin-700-normal.woff2);font-weight:700}
+@page{size:A5;margin:14mm 13mm 16mm}
+*{box-sizing:border-box}
+body{font-family:HS,sans-serif;color:#1c1d22;font-size:10.5pt;line-height:1.6;margin:0}
+.cover{background:#0c0e13;color:#f3f1ec;border-radius:10px;padding:20px 20px 18px;margin-bottom:16px}
+.chip{display:inline-block;font-size:8.5pt;font-weight:600;color:#6ee7a8;border:1px solid rgba(29,191,115,.6);border-radius:99px;padding:2px 10px}
+h1{font-size:19pt;line-height:1.25;margin:10px 0 6px}
+.g{color:#1dbf73}.o{color:#d97757}
+.cover p{margin:0;color:#c9c6bf;font-size:9.5pt}
+h2{font-size:12.5pt;margin:16px 0 6px;padding-bottom:3px;border-bottom:2px solid #1dbf73;break-after:avoid}
+h2 .n{color:#1dbf73}
+p{margin:5px 0}
+ol,ul{margin:4px 0 6px;padding-left:20px}
+li{margin:3px 0}
+.box{border-radius:8px;padding:9px 12px;margin:8px 0;break-inside:avoid}
+.ok{background:#eaf8f1;border:1px solid #bfe9d4}
+.warn{background:#fff4ec;border:1px solid #f4d2bd}
+.gray{background:#f3f3f1;border:1px solid #e2e1dc}
+code,.url{font-family:ui-monospace,Menlo,monospace;font-size:9pt;background:#f0efeb;padding:1px 5px;border-radius:4px;word-break:break-all}
+.prompt{font-family:HS;background:#1f1e1b;color:#ece9e2;border-radius:6px;padding:6px 10px;margin:4px 0;font-size:9.5pt}
+.shot{text-align:center;break-inside:avoid;margin:8px 0}
+.shot img{width:42%;border-radius:10px;border:1px solid #ddd}
+.cap{font-size:8.5pt;color:#777}
+table{width:100%;border-collapse:collapse;font-size:9.5pt;break-inside:avoid}
+td,th{border:1px solid #e2e1dc;padding:5px 7px;vertical-align:top;text-align:left}
+th{background:#f3f3f1}
+a{color:#0f8a52;text-decoration:none;font-weight:600}
+.foot{margin-top:16px;font-size:8.5pt;color:#888;text-align:center;border-top:1px solid #eee;padding-top:8px}
+.pb{break-before:page}
+@media screen{body{max-width:720px;margin:0 auto;padding:16px 14px 40px;font-size:16px}.shot img{width:min(70%,340px)}}
+</style>
+</head>
+<body>
+
+<div class="cover">
+<span class="chip">ফ্রি গাইড · ডিসেম্বর ২০২৬</span>
+<h1><span class="g">Fiverr MCP</span> + <span class="o">Claude</span><br>ফ্রিল্যান্সারদের জন্য সহজ গাইড</h1>
+<p>Fiverr-এর অফিসিয়াল কানেক্টর দিয়ে কীভাবে নিজের ইনবক্স Claude-এর সাথে যুক্ত করবেন, কী কী করা যায়, আর কী সাবধানতা রাখবেন।</p>
+</div>
+
+<h2><span class="n">১.</span> Fiverr MCP কী?</h2>
+<p>MCP (Model Context Protocol) হলো এমন একটা ব্যবস্থা, যেটা দিয়ে Claude বা ChatGPT-এর মতো AI অ্যাসিস্ট্যান্ট সরাসরি কোনো অ্যাপের সাথে কানেক্ট হতে পারে। Fiverr-এর নিজের দেওয়া <b>অফিসিয়াল MCP</b> আছে। এর মাধ্যমে চ্যাট থেকেই Fiverr-এর কাজ করা যায়।</p>
+<div class="box gray"><b>অফিসিয়াল সার্ভার:</b> <span class="url">https://mcp.fiverr.com/mcp</span><br>এর বাইরে অন্য কোনো লিংক বা "Fiverr MCP" নামের থার্ড-পার্টি টুল ব্যবহার করবেন না।</div>
+
+<h2><span class="n">২.</span> আগে কী ছিল, এখন কী হয়েছে</h2>
+<table>
+<tr><th>আগে</th><th>এখন</th></tr>
+<tr><td>শুধু বায়ারদের জন্য: ফ্রিল্যান্সার খোঁজা, প্রোফাইল ও রিভিউ দেখা, Mira-কে প্রজেক্ট বোঝানো।</td>
+<td>ফ্রিল্যান্সাররাও নিজের Fiverr ইনবক্স চালাতে পারবেন: মেসেজ পড়া, রিপ্লাই দেওয়া, ফাইল পাঠানো, star/archive/read করা।</td></tr>
+</table>
+<p class="cap">সূত্র: fiverr.com/mcp পেজে "Freelancers can manage their Fiverr inbox too" লেখা আছে।</p>
+
+<h2><span class="n">৩.</span> যা যা লাগবে</h2>
+<ul>
+<li>একটা <b>Claude</b> অ্যাকাউন্ট (claude.ai ওয়েব বা ডেস্কটপ অ্যাপ)। চাইলে ChatGPT-ও চলে।</li>
+<li>আপনার <b>Fiverr</b> অ্যাকাউন্ট। যে অ্যাকাউন্টে ক্লায়েন্টের সাথে কাজ করেন, সেটা দিয়েই লগইন করবেন।</li>
+<li>প্রথমবার সেটআপ কম্পিউটার বা ব্রাউজার থেকে করা সহজ। পরে মোবাইল অ্যাপেও ব্যবহার করা যায়।</li>
+</ul>
+
+<h2><span class="n">৪.</span> Claude-এ কানেক্ট করার ধাপ</h2>
+<ol>
+<li><b>claude.ai</b> খুলে <b>Settings → Connectors</b>-এ যান। সরাসরি লিংক: <span class="url">claude.ai/customize/connectors</span></li>
+<li>সার্চে <b>Fiverr</b> লিখে খুঁজুন, তারপর <b>Connect</b> চাপুন।
+<div class="box gray">লিস্টে না পেলে: <b>Add → Add custom connector</b> চাপুন। নাম দিন <b>Fiverr</b>, আর URL দিন <span class="url">https://mcp.fiverr.com/mcp</span></div></li>
+<li>Fiverr-এর পেজ (auth.fiverr.com) খুলবে। নিজের অ্যাকাউন্টে লগইন করুন। পেজে দেখাবে Claude কী কী দেখতে পারবে, যেমন Inbox আর Orders। পড়ে নিয়ে <b>Allow access</b> চাপুন।</li>
+<li>চ্যাটে ফিরে এসে মেসেজ বক্সের <b>+</b> চাপুন, তারপর <b>Connectors</b> থেকে <b>Fiverr</b> চালু আছে কিনা দেখে নিন।</li>
+</ol>
+<div class="shot"><img src="auth.jpg" alt="Fiverr Connect Claude পেজ"><div class="cap">Fiverr-এর অনুমতির পেজ (ইউজারনেম লুকানো)। নিচে Allow access চাপলেই কানেক্ট হয়ে যাবে।</div></div>
+<p><b>ChatGPT-এ:</b> Plugins/Apps-এ গিয়ে Fiverr খুঁজুন, <b>+</b> চাপুন, তারপর Try now।</p>
+
+<h2><span class="n">৫.</span> ফ্রিল্যান্সার হিসেবে যা করতে পারবেন</h2>
+<p>নিচের মতো সাধারণ বাংলায় লিখলেই হবে, কোনো কোড লাগে না:</p>
+<div class="prompt">আমার Fiverr ইনবক্স চেক করে বলো, কোন মেসেজগুলোর উত্তর এখনো বাকি।</div>
+<div class="prompt">গত রাত থেকে এখন পর্যন্ত ইনবক্সের একটা সামারি দাও। কার কী দরকার, কোনটা জরুরি।</div>
+<div class="prompt">এই ক্লায়েন্টের শেষ মেসেজ পড়ে একটা ভদ্র, প্রফেশনাল রিপ্লাই ড্রাফট করো। আগে আমাকে দেখাও।</div>
+<div class="prompt">ঠিক আছে, পাঠাও।</div>
+<div class="prompt">পুরনো যেসব চ্যাটে আর কিছু করার নেই, সেগুলো archive করো।</div>
+<div class="box ok"><b>সবচেয়ে কাজের দিক:</b> ঘুম থেকে উঠে Fiverr না খুলেই জানা যায় কোন ক্লায়েন্ট উত্তরের অপেক্ষায়, কোথায় ঝুঁকি, আর কার জন্য কী রিপ্লাই দেওয়া যায়।</div>
+
+<h2><span class="n">৬.</span> এখনো যেগুলো Fiverr ডট কমেই করতে হয়</h2>
+<p class="cap">নিজে ব্যবহার করে যা দেখেছি:</p>
+<ul>
+<li>ফাইল সরাসরি পাঠানো যায় না। ফাইলটা নিজে বেছে অ্যাটাচ করে দিতে হয়।</li>
+<li>ক্লায়েন্ট ফাইল পাঠালে সেটাও নিজে নামিয়ে Claude-কে দিতে হয়।</li>
+<li>কাস্টম অফার পাঠানো, অর্ডার ডেলিভারি দেওয়া আর গিগ এডিট করা এখনো fiverr.com-এই করতে হয়।</li>
+</ul>
+<p>আশা করা যায়, সামনের আপডেটে এগুলোও চলে আসবে।</p>
+
+<h2><span class="n">৭.</span> নিরাপদে ব্যবহারের টিপস</h2>
+<ul>
+<li><b>পাঠানোর আগে নিজে পড়ে নিন।</b> AI ড্রাফট করবে, কিন্তু কী যাবে সেই সিদ্ধান্ত আপনার।</li>
+<li>Fiverr-এর নিয়ম মেনে চলুন। চ্যাটে বাইরের যোগাযোগ (ইমেইল, ফোন, WhatsApp) বা বাইরে পেমেন্টের কথা লিখবেন না।</li>
+<li>ক্লায়েন্টের কোনো গোপন তথ্য অপ্রয়োজনে শেয়ার করবেন না।</li>
+<li>অ্যাক্সেস বাতিল করতে চাইলে Fiverr-এর <b>Account Settings → Linked Apps</b> থেকে Claude সরিয়ে দিন।</li>
+</ul>
+
+<div class="box warn"><b>দায় স্বীকার:</b> এটা Fiverr-এর নিজের দেওয়া অফিসিয়াল MCP। আমি নিজে ব্যবহার করছি, সেই অভিজ্ঞতা থেকেই এই গাইড শেয়ার করলাম। Fiverr একটা সেনসিটিভ প্ল্যাটফর্ম, এর নিজস্ব Terms &amp; Conditions আছে। তাই ব্যবহার করলে নিজ দায়িত্বে, নিয়ম মেনে করবেন। এই গাইড দেখে ব্যবহার করে কারো কোনো সমস্যা হলে, তার দায় আমার নয়।</div>
+
+<h2><span class="n">৮.</span> অফিসিয়াল লিংক</h2>
+<ul>
+<li>Fiverr MCP: <a href="https://www.fiverr.com/mcp">fiverr.com/mcp</a></li>
+<li>সেটআপ ডকুমেন্টেশন: <a href="https://www.fiverr.com/mcp/documentation">fiverr.com/mcp/documentation</a></li>
+<li>Fiverr হেল্প: <a href="https://help.fiverr.com/hc/en-us/articles/52715474121361-Using-Fiverr-MCP-in-your-AI-agent">Using Fiverr MCP in your AI agent</a></li>
+<li>Claude কানেক্টর: <a href="https://claude.ai/customize/connectors">claude.ai/customize/connectors</a></li>
+</ul>
+
+<div class="foot">Made with AI · Made by <a href="https://facebook.com/athirofficial">HM Athir</a></div>
+</body>
+</html>
